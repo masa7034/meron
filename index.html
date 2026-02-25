@@ -1,0 +1,470 @@
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>農作物盗難防止AIシステム | 常盤警備保障株式会社</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+        }
+
+        .clip-triangle {
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 50% 100%, 0 85%);
+        }
+
+        /* アイコン用グラデーションテキストクラス */
+        .icon-gradient-red {
+            background: linear-gradient(135deg, #ef4444 0%, #991b1b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        .icon-gradient-blue {
+            background: linear-gradient(135deg, #3b82f6 0%, #1e3a8a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        .icon-gradient-yellow {
+            background: linear-gradient(135deg, #f59e0b 0%, #b45309 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        /* 緊急性を演出する背景グラデーション */
+        .bg-gradient-alert {
+            background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md fixed w-full z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="font-bold text-xl md:text-2xl text-blue-900">
+                常盤警備保障株式会社
+            </div>
+            <a href="#contact"
+                class="hidden md:block bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-6 rounded-full transition duration-300">
+                <i class="fas fa-envelope mr-2"></i>お問い合わせ
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-white pt-24 pb-16 md:pt-32 md:pb-24 overflow-hidden">
+        <div class="container mx-auto px-4 flex flex-col items-center gap-10">
+
+            <!-- Image Content -->
+            <div class="w-full max-w-6xl relative">
+                <div class="absolute -inset-4 bg-blue-100 rounded-full blur-3xl opacity-50 -z-10"></div>
+                <!-- 画像用ラッパーを追加：overflow-hiddenで拡大した画像のはみ出しをカット -->
+                <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+                    <!-- 画像を scale-110 で拡大し、右下のアイコンをフレームアウトさせる -->
+                    <img src="https://ipsecurity.jp/wp-content/uploads/tomato1.png" alt="ビニールハウスのトマト"
+                        class="w-full h-auto transform scale-110 object-center">
+                </div>
+            </div>
+
+            <!-- Text Content -->
+            <div class="w-full max-w-4xl text-center z-10">
+                <div
+                    class="inline-block bg-red-600 text-white px-6 py-2 rounded-full mb-6 font-bold tracking-widest text-base md:text-lg animate-pulse">
+                    盗難被害ゼロへ
+                </div>
+                <h1 class="text-4xl md:text-6xl font-black mb-8 leading-tight text-gray-900">
+                    農作物盗難を<br class="hidden md:inline">AIで未然に防ぐ
+                </h1>
+                <p class="text-xl md:text-3xl font-bold mb-10 text-gray-600 leading-relaxed">
+                    動体検知 × スマホ通知で、<br>
+                    ビニールハウスを24時間守る
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-6">
+                    <a href="#product"
+                        class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-10 rounded shadow-lg transition duration-300 text-xl">
+                        システム詳細を見る
+                    </a>
+                    <a href="#contact"
+                        class="bg-red-600 hover:bg-red-700 text-white font-bold py-4 px-10 rounded shadow-lg transition duration-300 text-xl">
+                        まずは相談する
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-12">
+                <span class="text-red-700 bg-red-100 px-2 py-1">収穫目前の悲劇</span>を繰り返さないために
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Card 1 -->
+                <div
+                    class="bg-white p-8 shadow-lg border-l-8 border-red-700 relative overflow-hidden group hover:shadow-2xl transition duration-300">
+                    <div class="absolute top-0 right-0 -mr-4 -mt-4 w-24 h-24 bg-red-100 rounded-bl-full opacity-50 z-0">
+                    </div>
+                    <div class="relative z-10">
+                        <div class="text-6xl mb-6">
+                            <i class="fas fa-exclamation-triangle icon-gradient-red drop-shadow-sm"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-red-900 border-b-2 border-red-100 pb-2 inline-block">
+                            収穫間際を狙われる</h3>
+                        <p class="text-gray-600 font-medium mt-2">一番価値が高い時期に、根こそぎ盗られてしまう被害が多発。一年間の苦労が一瞬で無になります。</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="bg-white p-8 shadow-lg border-l-8 border-gray-800 relative overflow-hidden group hover:shadow-2xl transition duration-300">
+                    <div
+                        class="absolute top-0 right-0 -mr-4 -mt-4 w-24 h-24 bg-gray-200 rounded-bl-full opacity-50 z-0">
+                    </div>
+                    <div class="relative z-10">
+                        <div class="text-6xl mb-6">
+                            <i class="fas fa-eye-slash icon-gradient-red drop-shadow-sm"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900 border-b-2 border-gray-200 pb-2 inline-block">
+                            夜間の監視が困難</h3>
+                        <p class="text-gray-600 font-medium mt-2">広大な農地やビニールハウスを24時間人力で監視するのは物理的に不可能であり、隙を突かれます。</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="bg-white p-8 shadow-lg border-l-8 border-red-700 relative overflow-hidden group hover:shadow-2xl transition duration-300">
+                    <div class="absolute top-0 right-0 -mr-4 -mt-4 w-24 h-24 bg-red-100 rounded-bl-full opacity-50 z-0">
+                    </div>
+                    <div class="relative z-10">
+                        <div class="text-6xl mb-6">
+                            <i class="fas fa-handcuffs icon-gradient-red drop-shadow-sm"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-red-900 border-b-2 border-red-100 pb-2 inline-block">
+                            犯人が捕まらない</h3>
+                        <p class="text-gray-600 font-medium mt-2">証拠映像がなく、警察に通報しても捜査が難航。泣き寝入りするケースが後を絶ちません。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution & Product Section -->
+    <section id="product" class="py-20 bg-gray-900 text-white clip-triangle pb-32">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-red-500 font-bold tracking-wider text-lg">SOLUTION</span>
+                <h2
+                    class="text-3xl md:text-5xl font-bold mt-2 bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
+                    AIトリップワイヤー機能搭載<br>盗難通知システム</h2>
+            </div>
+
+            <div class="flex flex-col lg:flex-row items-center justify-center gap-12 max-w-6xl mx-auto">
+                <!-- Product Image Placeholder -->
+                <div class="w-full lg:w-1/2">
+                    <div
+                        class="bg-black rounded p-1 shadow-[0_0_20px_rgba(37,99,235,0.3)] border border-gray-700 transform hover:scale-105 transition duration-500">
+                        <!-- Simulated Camera Image Area -->
+                        <div
+                            class="bg-gray-800 aspect-video flex items-center justify-center mb-4 relative overflow-hidden group">
+                            <!-- 画像を指定のURLに差し替え -->
+                            <img src="https://ipsecurity.jp/wp-content/uploads/1_0_01_04_43140_552614526_crop_thumb-1.png"
+                                alt="IPS-NDM4425PTZ-Tioc 検知映像" class="w-full h-full object-cover opacity-90">
+                            <div
+                                class="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                                <span class="text-white font-bold border border-white px-4 py-2 tracking-widest">CAMERA
+                                    PREVIEW</span>
+                            </div>
+                        </div>
+                        <div class="text-white text-center p-4 bg-gray-900">
+                            <h3 class="text-xl font-bold mb-1 tracking-wider">IPS-NDM4425PTZ-Tioc</h3>
+                            <p class="text-sm text-gray-400">AI警備カラーネットワークカメラ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Specs -->
+                <div class="w-full lg:w-1/2">
+                    <h3 class="text-2xl font-bold mb-6 text-white border-l-4 border-red-600 pl-4">主な仕様・特徴</h3>
+                    <ul class="space-y-6">
+                        <li class="flex items-start">
+                            <div
+                                class="bg-gradient-to-br from-blue-500 to-blue-900 text-white rounded-none w-8 h-8 flex items-center justify-center mr-4 flex-shrink-0 font-bold shadow-lg">
+                                <i class="fas fa-check text-xs"></i>
+                            </div>
+                            <div>
+                                <strong class="block text-lg text-blue-300">4MP PoE 固定レンズ バレット型</strong>
+                                <span class="text-gray-400 text-sm">高画質で鮮明に記録。威圧感のあるバレット型で抑止効果も。</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div
+                                class="bg-gradient-to-br from-red-500 to-red-900 text-white rounded-none w-8 h-8 flex items-center justify-center mr-4 flex-shrink-0 font-bold shadow-lg">
+                                <i class="fas fa-bell text-xs"></i>
+                            </div>
+                            <div>
+                                <strong class="block text-lg text-red-400">AIトリップワイヤー機能</strong>
+                                <span class="text-gray-400 text-sm">指定ラインを越えた瞬間、AIが即座に検知。誤作動を排除し、確実な警備を実現。</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div
+                                class="bg-gradient-to-br from-blue-500 to-blue-900 text-white rounded-none w-8 h-8 flex items-center justify-center mr-4 flex-shrink-0 font-bold shadow-lg">
+                                <i class="fas fa-volume-up text-xs"></i>
+                            </div>
+                            <div>
+                                <strong class="block text-lg text-blue-300">スピーカー・マイク内蔵</strong>
+                                <span class="text-gray-400 text-sm">現場音の確認に加え、遠隔からの音声威嚇で犯人を撃退可能。</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div
+                                class="bg-gradient-to-br from-blue-500 to-blue-900 text-white rounded-none w-8 h-8 flex items-center justify-center mr-4 flex-shrink-0 font-bold shadow-lg">
+                                <i class="fas fa-eye text-xs"></i>
+                            </div>
+                            <div>
+                                <strong class="block text-lg text-blue-300">IR（赤外線）搭載</strong>
+                                <span class="text-gray-400 text-sm">完全な暗闇となるビニールハウス内でも、犯人の顔を鮮明に捉える暗視機能。</span>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="mt-10">
+                        <a href="https://ipsecurity.jp/product/ips-nbr4249-tioc-aic/" target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-flex items-center bg-gray-800 border border-gray-600 px-6 py-3 hover:bg-gray-700 transition text-sm tracking-wider">
+                            製品詳細スペックを見る <i class="fas fa-arrow-right ml-2 text-red-500"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- System Flow -->
+    <section id="flow" class="py-20 bg-gray-50 -mt-20 pt-32">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-16">
+                犯行を逃さない<br>システムフロー
+            </h2>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6 relative">
+
+                <!-- Step 1 -->
+                <div
+                    class="bg-blue-50 p-8 md:p-10 rounded-2xl shadow-xl w-full md:w-1/3 text-center relative z-10 border-b-8 border-blue-600 transform hover:-translate-y-2 transition duration-300">
+                    <div
+                        class="bg-blue-600 text-white w-14 h-14 rounded-full flex items-center justify-center font-bold text-2xl absolute -top-7 left-1/2 transform -translate-x-1/2 border-4 border-white shadow-md">
+                        1</div>
+                    <div class="text-6xl text-blue-600 mb-6 mt-4"><i class="fas fa-video"></i></div>
+                    <h3 class="font-bold text-2xl mb-4 text-blue-900">侵入者を検知</h3>
+                    <p class="text-gray-700 text-base leading-relaxed font-medium">
+                        AIカメラが人の動き（トリップワイヤー）に反応します。誤検知を減らし、確実に対象を捉えます。</p>
+                </div>
+
+                <!-- Arrow -->
+                <div class="hidden md:block text-4xl text-gray-300">
+                    <i class="fas fa-angle-right"></i>
+                </div>
+                <div class="block md:hidden text-4xl text-gray-300 my-4">
+                    <i class="fas fa-angle-down"></i>
+                </div>
+
+                <!-- Step 2 -->
+                <div
+                    class="bg-yellow-50 p-8 md:p-10 rounded-2xl shadow-xl w-full md:w-1/3 text-center relative z-10 border-b-8 border-yellow-500 transform hover:-translate-y-2 transition duration-300">
+                    <div
+                        class="bg-yellow-500 text-white w-14 h-14 rounded-full flex items-center justify-center font-bold text-2xl absolute -top-7 left-1/2 transform -translate-x-1/2 border-4 border-white shadow-md">
+                        2</div>
+                    <div class="text-6xl text-yellow-500 mb-6 mt-4"><i class="fas fa-mobile-alt"></i></div>
+                    <h3 class="font-bold text-2xl mb-4 text-yellow-700">スマホへ即時通知</h3>
+                    <p class="text-gray-700 text-base leading-relaxed font-medium">
+                        農家様のスマートフォンにアラート通知が届きます。場所を問わず異変を知ることができます。</p>
+                </div>
+
+                <!-- Arrow -->
+                <div class="hidden md:block text-4xl text-gray-300">
+                    <i class="fas fa-angle-right"></i>
+                </div>
+                <div class="block md:hidden text-4xl text-gray-300 my-4">
+                    <i class="fas fa-angle-down"></i>
+                </div>
+
+                <!-- Step 3 -->
+                <div
+                    class="bg-red-50 p-8 md:p-10 rounded-2xl shadow-xl w-full md:w-1/3 text-center relative z-10 border-b-8 border-red-600 transform hover:-translate-y-2 transition duration-300">
+                    <div
+                        class="bg-red-600 text-white w-14 h-14 rounded-full flex items-center justify-center font-bold text-2xl absolute -top-7 left-1/2 transform -translate-x-1/2 border-4 border-white shadow-md">
+                        3</div>
+                    <div class="text-6xl text-red-600 mb-6 mt-4"><i class="fas fa-user-police"></i></div>
+                    <h3 class="font-bold text-2xl mb-4 text-red-800">確認・通報</h3>
+                    <p class="text-gray-700 text-base leading-relaxed font-medium">
+                        リアルタイム映像を確認し、その場で警察へ通報。証拠映像も自動で保存されます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2 Major Points -->
+    <section id="points" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-16">選ばれる2つの理由</h2>
+
+            <!-- Point 1 -->
+            <div class="flex flex-col md:flex-row items-center gap-8 mb-16 max-w-6xl mx-auto">
+                <div class="w-full md:w-1/2 order-2 md:order-1">
+                    <!-- テキストブロックに背景色を追加して大きく表示 -->
+                    <div class="bg-gray-100 p-10 rounded-3xl shadow-lg relative border border-gray-200">
+                        <div class="text-blue-600 font-black text-6xl opacity-10 absolute top-4 right-6">01</div>
+                        <h3
+                            class="text-2xl md:text-3xl font-bold text-gray-800 mb-6 border-l-8 border-blue-600 pl-6 leading-tight">
+                            犯行現場を<br>リアルタイムで確認
+                        </h3>
+                        <p class="text-gray-700 leading-loose text-lg font-medium">
+                            通知が来てすぐに映像を確認できるため、誤検知かどうかの判断も即座に行えます。証拠映像を録画するだけでなく、「今起きていること」を把握できるスピード感が、被害を最小限に抑える鍵となります。
+                        </p>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 order-1 md:order-2">
+                    <div
+                        class="bg-blue-50 rounded-2xl p-2 flex justify-center items-center h-80 shadow-md overflow-hidden relative transform rotate-2 hover:rotate-0 transition duration-500">
+                        <!-- スマホの画像 -->
+                        <img src="https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                            alt="スマホで映像確認" class="w-full h-full object-cover rounded-xl opacity-90">
+                        <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                            <i class="fas fa-mobile-alt text-7xl text-white drop-shadow-xl opacity-80"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Point 2 -->
+            <div class="flex flex-col md:flex-row items-center gap-8 max-w-6xl mx-auto">
+                <div class="w-full md:w-1/2">
+                    <div
+                        class="bg-blue-50 rounded-2xl p-2 flex justify-center items-center h-80 shadow-md overflow-hidden relative transform -rotate-2 hover:rotate-0 transition duration-500">
+                        <!-- 農園の風景画像 -->
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80"
+                            alt="農園の風景" class="w-full h-full object-cover rounded-xl opacity-90">
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <!-- テキストブロックに背景色を追加して大きく表示 -->
+                    <div class="bg-gray-100 p-10 rounded-3xl shadow-lg relative border border-gray-200">
+                        <div class="text-blue-600 font-black text-6xl opacity-10 absolute top-4 right-6">02</div>
+                        <h3
+                            class="text-2xl md:text-3xl font-bold text-gray-800 mb-6 border-l-8 border-blue-600 pl-6 leading-tight">
+                            ネットがない現場でも<br>遠隔監視が可能
+                        </h3>
+                        <p class="text-gray-700 leading-loose text-lg font-medium">
+                            ビニールハウスや農地にはインターネット回線が引かれていないことが一般的です。本システムでは<span
+                                class="font-bold text-blue-600 bg-blue-100 px-2 py-1 rounded">M2Mルーター</span>を使用することで、固定回線のない場所からでも遠隔監視を実現します。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Youtube Video -->
+    <section id="movie" class="py-20 bg-gray-900 text-white text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12">実際の検知映像をご覧ください</h2>
+
+            <!-- Movie 1 -->
+            <p class="text-white text-lg font-bold mb-4">
+                AI警備カラーカメラ夜間撮影性能比較スマートイルミネーション
+            </p>
+            <div class="max-w-4xl mx-auto aspect-video rounded-lg overflow-hidden shadow-2xl border-4 border-gray-700">
+                <iframe class="w-full h-full" src="https://www.youtube.com/embed/JbsIxEmNzPU?si=nKsIJ8Anu2sO_ffv"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+
+            <!-- Movie 2 -->
+            <p class="text-white text-lg font-bold mt-16 mb-4">
+                AIカラーカメラ屋外編本州最南端での夜間撮影
+            </p>
+            <div class="max-w-4xl mx-auto aspect-video rounded-lg overflow-hidden shadow-2xl border-4 border-gray-700">
+                <iframe class="w-full h-full" src="https://www.youtube.com/embed/tqQqy0u8c2Y?si=wRNOJOe-cD0f8QpZ"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+
+            <!-- Movie 3 -->
+            <p class="text-white text-lg font-bold mt-16 mb-4">
+                AIカラーカメラ夜間ナンバープレートデモ動画
+            </p>
+            <div class="max-w-4xl mx-auto aspect-video rounded-lg overflow-hidden shadow-2xl border-4 border-gray-700">
+                <iframe class="w-full h-full" src="https://www.youtube.com/embed/K4L6Zyb1_cY?si=JMKOFGXAmj7n_OI"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+
+            <p class="mt-8 text-gray-400 text-sm">※動画はシステムの動作イメージです。</p>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" class="bg-blue-900 text-white py-20">
+        <div class="container mx-auto px-4">
+            <div class="bg-white text-gray-800 rounded-xl shadow-2xl p-8 md:p-12 max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">お問い合わせ</h2>
+                    <p class="text-gray-600">
+                        盗難対策のご相談、お見積もりなどお気軽にご連絡ください。<br>
+                        現地の状況に合わせた最適なプランをご提案します。
+                    </p>
+                </div>
+
+                <div class="flex flex-col md:flex-row justify-around items-center gap-8">
+                    <!-- Phone -->
+                    <div class="text-center">
+                        <p class="text-sm text-gray-500 mb-2">お電話でのお問い合わせ</p>
+                        <a href="tel:029-284-1266"
+                            class="text-3xl md:text-4xl font-black text-blue-900 hover:text-blue-700 transition">
+                            <i class="fas fa-phone-alt text-2xl mr-2"></i>029-284-1266
+                        </a>
+                        <p class="text-xs text-gray-400 mt-2">受付時間：平日 9:00〜18:00</p>
+                    </div>
+
+                    <!-- Divider -->
+                    <div class="hidden md:block w-px h-24 bg-gray-300"></div>
+
+                    <!-- Email -->
+                    <div class="text-center">
+                        <p class="text-sm text-gray-500 mb-2">メールでのお問い合わせ</p>
+                        <a href="mailto:tkw_suzuki@yahoo.co.jp"
+                            class="text-xl md:text-2xl font-bold text-blue-900 hover:text-blue-700 transition break-all">
+                            <i class="fas fa-envelope mr-2"></i>tkw_suzuki@yahoo.co.jp
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Company Info -->
+            <div class="mt-16 text-center border-t border-blue-800 pt-8">
+                <h3 class="text-xl font-bold mb-2">常盤警備保障株式会社</h3>
+                <p class="text-blue-200 mb-1">〒830-0063 福岡県久留米市荒木町荒木1972-17</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
